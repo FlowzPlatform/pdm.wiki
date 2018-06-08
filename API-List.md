@@ -34,3 +34,10 @@
 * GET { params: userID } { query_string_params: all=1, supplier=false, $limit=20 }
   * Response
     > [{"esUser":"599556c71d1001**20729","id":"b2c*74-83e3-469a-9569-4d3d**41c66","password":"d0*840-1afb-11e8-bb04-25bc**f946","status":"completed","userId":"599*0556c71d**1c0229","virtualShopName":"aakron"},{"company":"aakron","esUser":"599140*6c71d100**072","id":"772e-a130-*01c-9a3f-aade7**4acf","password":"d0*840-1afb-11e8-bb04-25bc**f946","status":"completed","userId":"599*0556c71d**1c0229"}]
+
+### Categories
+[https://api.flowzdigital.com/pdmnew/categories](https://api.flowzdigital.com/pdmnew/categories) { headers: authorization, vid }
+
+* GET { params: site_id }
+  * Response
+    > {"took":15,"timed_out":false,"_shards":{"total":5,"successful":5,"skipped":0,"failed":0},"hits":{"total":3467,"max_score":0,"hits":[]},"aggregations":{"group_by_category":{"doc_count_error_upper_bound":0,"sum_other_doc_count":86,"buckets":[{"key":"Non-Promotional Products","doc_count":2098},{"key":"Business Displays","doc_count":1067},{"key":"Flags Of The World","doc_count":974}]}
